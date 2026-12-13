@@ -46,7 +46,7 @@ if (contactForm instanceof HTMLFormElement) {
     const phone = String(data.get("phone") || "").trim();
     const message = String(data.get("message") || "").trim();
 
-    if (!email || email === "firm@example.com") {
+    if (!email) {
       if (status) {
         status.textContent = "The firm’s email address has not been configured yet. Please contact the chambers directly.";
       }
