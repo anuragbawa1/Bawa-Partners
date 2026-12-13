@@ -1,2 +1,2 @@
-# BawaLawChambers
-Bawa Law Chambers Website
+# Bawa & Partners
+Bawa & Partners Website

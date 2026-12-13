@@ -48,7 +48,7 @@ if (contactForm instanceof HTMLFormElement) {
 
     if (!email) {
       if (status) {
-        status.textContent = "The firm’s email address has not been configured yet. Please contact the chambers directly.";
+        status.textContent = "The firm’s email address has not been configured yet. Please contact the firm directly.";
       }
       return;
     }
