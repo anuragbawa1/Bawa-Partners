@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" role="img" aria-labelledby="title description">
+  <title id="title">Tushar Bawa portrait</title>
+  <desc id="description">A formal illustrated portrait of an advocate</desc>
+  <rect width="560" height="720" fill="#ddd7c9"/>
+  <circle cx="410" cy="142" r="118" fill="#c2a778" opacity=".72"/>
+  <path d="M0 560L560 398V720H0Z" fill="#c9c2b2"/>
+  <path d="M96 720c22-149 100-244 184-244s162 95 184 244Z" fill="#203b35"/>
+  <path d="M232 486h96v92h-96z" fill="#b99b7b"/>
+  <path d="M226 508l54 83 54-83 52 36-106 176-106-176Z" fill="#f2eee5"/>
+  <ellipse cx="280" cy="336" rx="112" ry="148" fill="#c7a98a"/>
+  <path d="M176 332c-6-94 21-168 104-168 87 0 117 78 104 168-20-74-55-119-104-119-50 0-84 45-104 119Z" fill="#252e2c"/>
+  <path d="M212 310c15-8 31-8 46 0M302 310c15-8 31-8 46 0" fill="none" stroke="#4d4b45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 394c8 7 16 7 24 0" fill="none" stroke="#775d4d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M238 428c28 22 56 22 84 0" fill="none" stroke="#594d45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M280 591l-52-55 52-40 52 40Z" fill="#172d29"/>
+</svg>
